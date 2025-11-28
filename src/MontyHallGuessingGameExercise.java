@@ -88,3 +88,4 @@ public class MontyHallGuessingGameExercise {
         System.out.println("Monty opens door " + n + " and shows you a " + contains);
     }
 }
+
